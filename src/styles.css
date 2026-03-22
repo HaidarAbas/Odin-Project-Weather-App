@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.content-wrapper {
+    margin: 0 auto;
+    padding-top: 5%;
+    width: fit-content;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+
+    position: relative;
+}
+
+.weather-forecast-data-container {
+    display: grid;
+
+    gap: 8px;
+    padding: 4px;
+
+    grid-template-columns: repeat(7, 140px);
+    /* background-color: aqua; */
+}
+
+.weather-data-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+
+    height: 200px;
+    padding: 4px;
+    text-align: center;
+
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.weather-img {
+    height: 60px;
+    width: 60px;
+}
+
+.weather-forecast-title {
+    font-size: 1.2em;
+}
+
+.weather-current-data-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    gap: 32px;
+}
+
+#weatherCurrentBlurb {
+    font-size: 1.3em;
+}
+
+#weatherCurrentDesc {
+    font-size: 1.5em;
+}
+
+#lblUnit {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    font-size: 1.1em;
+
+    position: absolute;
+    left: 0;
+    top: 20px;
+}
+
+#selUnit {
+    padding: 4px;
+    font-size: 0.8em;
+}
+
+footer {
+    position: absolute;
+    bottom: 10px;
+    left: 6px;
+}
